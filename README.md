@@ -30,3 +30,7 @@ build.cmd
 ## 鸣谢
 
 感谢 [Mewjector](https://github.com/githubuser508/mewjector)、[MewUI API](https://github.com/Pseudonym-Tim/mewgenics-ui-api) 和 [Dear ImGui](https://github.com/ocornut/imgui)。第三方许可证见 `licenses/`。原游戏资源归游戏权利人所有。
+
+## 许可证
+
+本模组的原创源码和文档采用 [MIT 许可证](LICENSE)。第三方组件及其许可声明不变，见 `licenses/`。Mewgenics 的原始素材及从游戏提取的内容（包括编入 DLL 或打包在修改后资源文件中的内容）不在本 MIT 授权范围内，相关权利归各自权利人所有。
